@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">SolidCAD</string>
+    <string name="cd_toggle_feature_tree">شجرة التصميم الهندسي</string>
+    <string name="cd_undo">تراجع</string>
+    <string name="cd_redo">إعادة</string>
+    <string name="cd_display_style">نمط العرض ثلاثي الأبعاد</string>
+    <string name="cd_section_view">المقطع العرضي</string>
+    <string name="cd_export_cad">تصدير الملف ثلاثي الأبعاد</string>
+    <string name="cd_view_orientation">تغيير زاوية العرض</string>
+    <string name="cd_fit_view">ملاءمة المجسم للشاشة</string>
+    <string name="cd_save_part">حفظ القطعة</string>
+    <string name="cd_close_panel">إغلاق اللوحة</string>
+    <string name="cd_delete_feature">حذف العملية</string>
+    <string name="cd_toggle_suppress">إخفاء أو إظهار العملية</string>
+    <string name="cd_edit_feature">تعديل أبعاد العملية</string>
+    <string name="cd_toggle_grid">إظهار أو إخفاء الشبكة</string>
+    <string name="cd_toggle_planes">إظهار أو إخفاء مستويات المرجع</string>
+    <string name="cd_toggle_projection">تبديل الإسقاط المنظوري والمتعامد</string>
+    <string name="cd_new_part">قطعة جديدة</string>
+    <string name="cd_add_feature">إضافة عملية هندسية</string>
+    <string name="cd_measure_tool">أداة القياس الذكي بين نقطتين</string>
+    <string name="cd_center_of_mass">إظهار مركز الكتلة</string>
+    <string name="cd_move_feature_up">تحريك العملية للأعلى</string>
+    <string name="cd_move_feature_down">تحريك العملية للأسفل</string>
+    <string name="cd_duplicate_feature">نسخ العملية</string>
+</resources>

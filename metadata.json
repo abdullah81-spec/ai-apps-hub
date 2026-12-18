@@ -1,0 +1,8 @@
+{
+  "name": "SolidCAD",
+  "description": "A powerful 3D modeling and CAD design application specifically built for Android devices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
